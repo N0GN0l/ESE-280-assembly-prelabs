@@ -139,6 +139,7 @@ display_count_LCD:
     	rcall serial_send
 	pop r16
 	rcall serial_send
+	ret
 	
 
 
