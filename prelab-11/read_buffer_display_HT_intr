@@ -129,6 +129,7 @@ main_loop:
 ;*
 ;***************************************************************************
 USART1_RXC_ISR:
+	cli
 	push r16                         ;Saves the registers values           
 	in r16, CPU_SREG                 ;Copies the status register in r16
 	push r16
@@ -158,6 +159,7 @@ isr_return:
 	pop r16
 	out CPU_SREG, r16
 	pop r16
+	sei
     reti                            ;Returns from interrupt and re-enables the global interrupts
 
 
