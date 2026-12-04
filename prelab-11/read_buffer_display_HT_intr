@@ -35,7 +35,6 @@ buff_flag: .byte 1 				    ;Memory flag, 1 = a complete string is in mem_buffer 
 .org 0x0000
 rjmp start                          ;Jump over the reset subroutine so the CPU actually reaches start
 
-.equ USART1_RXC_vect = 0x0040
 .org USART1_RXC_vect                ;Vector for USART1 Receive Complete
 	rjmp USART1_RXC_ISR
 
